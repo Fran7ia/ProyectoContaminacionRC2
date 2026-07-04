@@ -1,0 +1,5 @@
+Contaminante|Limite
+CO2|1000
+PM25|15
+NO2|25
+SO2|40
